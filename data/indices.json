@@ -1,7 +1,9 @@
 {
  "meta": {
   "sample": false,
-  "errors": []
+  "errors": [
+   "vpi: keine Daten (61111-0002: Destatis: Für die Teiltabelle mit der Metadatenkombination:\nVerbraucherpreisinde)"
+  ]
  },
  "series": {
   "draht": {
@@ -47,7 +49,7 @@
      "v": 114.7
     }
    ],
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "table": "61241-0006"
   },
   "aki": {
@@ -118,14 +120,18 @@
     },
     {
      "p": "2026-Q1",
-     "v": 109.621
+     "v": 109.59
     },
     {
      "p": "2026-Q2",
-     "v": 134.293
+     "v": 134.431
+    },
+    {
+     "p": "2026-Q3",
+     "v": 112.496
     }
    ],
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "table": "62421-0001"
   },
   "vpi": {
@@ -409,7 +415,7 @@
      "v": 171.1
     }
    ],
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "table": "61241-0004"
   }
  }
